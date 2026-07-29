@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>贵阳乐堡PRO套餐酒吧指南</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'PingFang SC','Microsoft YaHei','Helvetica Neue',sans-serif;background:#f0efe9;color:#2c2c2a;line-height:1.6}
+.container{max-width:800px;margin:0 auto;padding:0 16px 60px}
+.hero{background:#1a1a1a;color:#fff;padding:40px 20px 36px;border-radius:0 0 20px 20px;margin-bottom:24px;text-align:center}
+.hero .icon{font-size:36px;margin-bottom:6px;display:block}
+.hero h1{font-size:24px;font-weight:700;margin-bottom:6px}
+.hero .sub{font-size:13px;color:#999}
+.hero .tag{display:inline-block;margin-top:12px;background:rgba(255,215,0,0.12);color:#ffd700;font-size:12px;padding:4px 14px;border-radius:16px}
+.stats{display:-webkit-box;display:-webkit-flex;display:flex;margin-bottom:24px;margin-left:-5px;margin-right:-5px}
+.stat-card{-webkit-box-flex:1;-webkit-flex:1;flex:1;margin:0 5px;background:#fff;border-radius:12px;padding:14px 6px;text-align:center}
+.stat-card .num{font-size:20px;font-weight:700;color:#1a1a1a;display:block}
+.stat-card .lbl{font-size:11px;color:#999;display:block;margin-top:2px}
+.filter-bar{display:-webkit-box;display:-webkit-flex;display:flex;margin-bottom:18px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+.filter-btn{-webkit-flex-shrink:0;flex-shrink:0;margin-right:8px;padding:7px 18px;border-radius:18px;border:1px solid #ddd;background:#fff;font-size:13px;color:#555;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.filter-btn.active{background:#1a1a1a;color:#ffd700;border-color:#1a1a1a}
+.bar-card{background:#fff;border-radius:14px;margin-bottom:12px;padding:16px 16px 14px}
+.bar-top{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-pack:justify;-webkit-justify-content:space-between;justify-content:space-between;-webkit-box-align:flex-start;-webkit-align-items:flex-start;align-items:flex-start;margin-bottom:8px}
+.bar-name{font-size:16px;font-weight:600;color:#1a1a1a;line-height:1.4}
+.bar-district{display:inline-block;font-size:11px;padding:2px 8px;border-radius:8px;background:#f0efe9;color:#777;margin-left:6px;font-weight:400;white-space:nowrap;vertical-align:middle}
+.bar-addr{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:flex-start;-webkit-align-items:flex-start;align-items:flex-start;margin-bottom:10px;font-size:13px;color:#666}
+.addr-icon{-webkit-flex-shrink:0;flex-shrink:0;width:16px;height:16px;margin-right:4px;margin-top:2px}
+.map-links{display:-webkit-box;display:-webkit-flex;display:flex;margin-bottom:12px;overflow-x:auto}
+.map-link{display:-webkit-inline-box;display:-webkit-inline-flex;display:inline-flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-flex-shrink:0;flex-shrink:0;margin-right:6px;padding:6px 12px;border-radius:14px;font-size:12px;text-decoration:none;border:1px solid #e0e0d8;color:#555;background:#faf9f5;-webkit-tap-highlight-color:transparent}
+.map-link .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
+.map-link.gaode{color:#1686f6;border-color:#b8d8fb}
+.map-link.gaode .dot{background:#1686f6}
+.map-link.baidu{color:#de3e2b;border-color:#f5c4b3}
+.map-link.baidu .dot{background:#de3e2b}
+.map-link.tencent{color:#07c160;border-color:#b8eccd}
+.map-link.tencent .dot{background:#07c160}
+.prices{background:#faf9f5;border-radius:12px;padding:10px 14px}
+.price-label{font-size:11px;color:#999;margin-bottom:6px;font-weight:500}
+.price-row{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-pack:justify;-webkit-justify-content:space-between;justify-content:space-between;-webkit-box-align:center;-webkit-align-items:center;align-items:center;padding:8px 0;border-bottom:1px solid #eee}
+.price-row:last-child{border-bottom:none}
+.price-info{font-size:14px;color:#333}
+.price-info .gift{color:#c99b1c;font-size:12px;margin-left:6px;font-weight:500}
+.price-value{font-size:18px;font-weight:700;color:#1a1a1a;text-align:right}
+.price-value .yuan{font-size:12px;font-weight:400;color:#aaa;margin-left:1px}
+.per-price{font-size:11px;color:#bbb;text-align:right;margin-top:1px}
+.no-result{text-align:center;padding:40px 16px;color:#999;font-size:14px}
+.footer{text-align:center;padding:30px 16px;font-size:12px;color:#bbb}
+.footer span{display:block}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="icon">🍺</span>
+  <h1>贵阳乐堡PRO套餐指南</h1>
+  <p class="sub">18家酒吧 · 覆盖4个城区 · 最低58元起</p>
+  <span class="tag">长期有效 · 持续更新</span>
+</div>
+
+<div class="container">
+
+  <div class="stats">
+    <div class="stat-card"><span class="num">18</span><span class="lbl">合作酒吧</span></div>
+    <div class="stat-card"><span class="num">4</span><span class="lbl">覆盖城区</span></div>
+    <div class="stat-card"><span class="num">22</span><span class="lbl">套餐方案</span></div>
+    <div class="stat-card"><span class="num">58元起</span><span class="lbl">最低消费</span></div>
+  </div>
+
+  <div class="filter-bar" id="filter-bar">
+    <button class="filter-btn active" data-filter="all">全部</button>
+    <button class="filter-btn" data-filter="nanming">南明区</button>
+    <button class="filter-btn" data-filter="yunyan">云岩区</button>
+    <button class="filter-btn" data-filter="baiyun">白云区</button>
+    <button class="filter-btn" data-filter="guanshanhu">观山湖区</button>
+  </div>
+
+  <div id="bar-list"></div>
+  <div class="no-result" id="no-result" style="display:none">该区域暂无酒吧信息</div>
+
+</div>
+
+<div class="footer">
+  <span>贵阳乐堡PRO套餐酒吧指南</span>
+  <span>数据更新于 2026年7月</span>
+</div>
+
+<script>
+(function(){
+  var bars = [
+    {name:"家屋头Live",addr:"花果园M区中环街负一楼50A号",district:"nanming",districtName:"南明区",prices:[{desc:"12听",price:"186",gift:""},{desc:"24听",price:"348",gift:"赠送6罐"}]},
+    {name:"麻乌酒吧（花果园店）",addr:"花果园兰花广场BRT站二楼",district:"nanming",districtName:"南明区",prices:[{desc:"12听",price:"158",gift:""}]},
+    {name:"麻乌酒吧（青云市集店）",addr:"南明区青云市集A栋5楼",district:"nanming",districtName:"南明区",prices:[{desc:"12听",price:"158",gift:""}]},
+    {name:"麻乌酒吧（喷水池店）",addr:"云岩区信合大厦3楼1号",district:"yunyan",districtName:"云岩区",prices:[{desc:"12听",price:"158",gift:""}]},
+    {name:"葫芦HULOO",addr:"南明区河滨街道瑞金南路103号1单元1层4A号",district:"nanming",districtName:"南明区",prices:[{desc:"6听",price:"59.9",gift:""}]},
+    {name:"阿芒的里博热索（文体园店）",addr:"南明区05体育文创园5栋",district:"nanming",districtName:"南明区",prices:[{desc:"12听",price:"198",gift:"赠送3罐"},{desc:"24罐",price:"396",gift:"赠送6罐"}]},
+    {name:"款天音乐酒吧",addr:"云岩区文昌阁街道延安东路37号物资大厦裙楼商场三楼3-9号",district:"yunyan",districtName:"云岩区",prices:[{desc:"20听+小吃",price:"190",gift:""},{desc:"40听+小吃",price:"368",gift:""}]},
+    {name:"方舟集民谣酒馆",addr:"云岩区水东路街道水东路中天未来方舟德郡东侧约220米",district:"yunyan",districtName:"云岩区",prices:[{desc:"24听+小吃",price:"198",gift:""}]},
+    {name:"ML BEER超市",addr:"云岩区黔灵东路街道友谊小区西南106号",district:"yunyan",districtName:"云岩区",prices:[{desc:"12听",price:"128",gift:"赠送3听"},{desc:"24听",price:"238",gift:"赠送6听"}]},
+    {name:"PAYA PARTY LIVE",addr:"云岩区太平路太平船屋3-L2-1",district:"yunyan",districtName:"云岩区",prices:[{desc:"6听",price:"58",gift:""},{desc:"20听+小吃",price:"338",gift:""},{desc:"40听+小吃",price:"658",gift:""}]},
+    {name:"NO.36 BAR（太平路店）",addr:"云岩区太平路36号1楼",district:"yunyan",districtName:"云岩区",prices:[{desc:"24听",price:"308",gift:""}]},
+    {name:"NO.36 BAR（国贸新印1950店）",addr:"云岩区黔灵东路街道友谊路186号新印1950一楼(铺位号11-01)",district:"yunyan",districtName:"云岩区",prices:[{desc:"24听",price:"298",gift:""}]},
+    {name:"忘忧酒馆",addr:"南明区大十字铜锣湾广场部落集",district:"nanming",districtName:"南明区",prices:[{desc:"24听",price:"238",gift:""}]},
+    {name:"九点酒",addr:"南明区大十字铜锣湾广场部落集",district:"nanming",districtName:"南明区",prices:[{desc:"24听",price:"238",gift:""}]},
+    {name:"故黔民谣酒馆",addr:"白云区龙井路梵华里1楼",district:"baiyun",districtName:"白云区",prices:[{desc:"30听",price:"268",gift:""}]},
+    {name:"56号酒吧",addr:"白云区龙井路奥特莱斯二楼",district:"baiyun",districtName:"白云区",prices:[{desc:"24听",price:"228",gift:""}]},
+    {name:"山海LIVE（翠柳路店）",addr:"观山湖区卡斯特城市广场C栋负一层",district:"guanshanhu",districtName:"观山湖区",prices:[{desc:"24听",price:"268",gift:""}]}
+  ];
+
+  function getMapUrl(type, addr) {
+    var q = encodeURIComponent(addr);
+    if (type === 'gaode') return 'https://uri.amap.com/search?keyword=' + q;
+    if (type === 'baidu') return 'https://map.baidu.com/search/' + q;
+    if (type === 'tencent') return 'https://map.qq.com/?keyword=' + q;
+    return '#';
+  }
+
+  function renderBars(filterDistrict) {
+    var listEl = document.getElementById('bar-list');
+    var noResultEl = document.getElementById('no-result');
+    var filtered = [];
+    for (var i = 0; i < bars.length; i++) {
+      if (filterDistrict === 'all' || bars[i].district === filterDistrict) {
+        filtered.push(bars[i]);
+      }
+    }
+
+    if (filtered.length === 0) {
+      listEl.innerHTML = '';
+      noResultEl.style.display = 'block';
+      return;
+    }
+    noResultEl.style.display = 'none';
+
+    var html = '';
+    for (var j = 0; j < filtered.length; j++) {
+      var bar = filtered[j];
+      html += '<div class="bar-card">';
+      html += '<div class="bar-top"><span class="bar-name">' + bar.name + '<span class="bar-district">' + bar.districtName + '</span></span></div>';
+      html += '<div class="bar-addr">';
+      html += '<svg class="addr-icon" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>';
+      html += '<span>' + bar.addr + '</span></div>';
+      html += '<div class="map-links">';
+      html += '<a class="map-link gaode" href="' + getMapUrl('gaode', bar.addr) + '"><span class="dot"></span>高德地图</a>';
+      html += '<a class="map-link baidu" href="' + getMapUrl('baidu', bar.addr) + '"><span class="dot"></span>百度地图</a>';
+      html += '<a class="map-link tencent" href="' + getMapUrl('tencent', bar.addr) + '"><span class="dot"></span>腾讯地图</a>';
+      html += '</div>';
+      html += '<div class="prices"><div class="price-label">乐堡PRO套餐</div>';
+      for (var k = 0; k < bar.prices.length; k++) {
+        var p = bar.prices[k];
+        html += '<div class="price-row">';
+        html += '<span class="price-info">' + p.desc + (p.gift ? '<span class="gift">' + p.gift + '</span>' : '') + '</span>';
+        html += '<div><div class="price-value">' + p.price + '<span class="yuan">元</span></div>';
+        var qty = parseInt(p.desc);
+        if (qty > 0 && (p.desc.indexOf('听') > -1 || p.desc.indexOf('罐') > -1)) {
+          var unitPrice = (parseFloat(p.price) / qty).toFixed(1);
+          html += '<div class="per-price">约' + unitPrice + '元/听</div>';
+        }
+        html += '</div></div>';
+      }
+      html += '</div></div>';
+    }
+    listEl.innerHTML = html;
+  }
+
+  function setFilter(filterVal, btnEl) {
+    var btns = document.querySelectorAll('.filter-btn');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].className = 'filter-btn';
+    }
+    btnEl.className = 'filter-btn active';
+    renderBars(filterVal);
+  }
+
+  var filterBar = document.getElementById('filter-bar');
+  filterBar.addEventListener('click', function(e) {
+    var target = e.target;
+    if (target && target.tagName === 'BUTTON') {
+      var filterVal = target.getAttribute('data-filter');
+      setFilter(filterVal, target);
+    }
+  });
+
+  renderBars('all');
+})();
+</script>
+
+</body>
+</html>
